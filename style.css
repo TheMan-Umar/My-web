@@ -1,0 +1,70 @@
+body {
+  margin: auto 0;
+}
+
+.container {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-rows: 2fr;
+  margin: 0;
+  /* text-align: center; */
+}
+
+.section {
+  padding: 250px;
+  text-align: center;
+  border: 1px solid black;
+  transition: all 0.3s linear;
+}
+
+.section:hover {
+    -webkit-box-shadow:rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+    -moz-box-shadow:rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+    -o-box-shadow:rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+    box-shadow:rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+}
+
+/* NAVIGATION */
+.logo {
+  background: teal;
+  grid-column: 1/-1;
+  padding: 5px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  text-align: left;
+}
+
+.home {
+  background: rgb(68, 8, 137);
+  grid-column: span 4;
+}
+
+.about {
+  background: rgb(32, 0, 128);
+  grid-column: 5/-1;
+}
+
+.portfolio {
+  background: gray;
+  grid-column: 1/-1;
+}
+
+.resume {
+  background: rgb(83, 128, 0);
+  grid-column: span 3;
+}
+
+.contact {
+  background: rgb(12, 74, 74);
+  grid-column: span 4;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  background-color: blueviolet;
+  position: absolute;
+  width: 100%;
+}
